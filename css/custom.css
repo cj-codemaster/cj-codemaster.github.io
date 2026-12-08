@@ -1,0 +1,138 @@
+/* Small additions on top of the Clean Blog theme */
+.lead-intro {
+  font-size: 1.2rem;
+  line-height: 1.7;
+}
+
+.resume-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+.resume-actions .btn {
+  padding: 0.6rem 1rem;
+  font-size: 0.75rem;
+}
+
+.resume-section {
+  scroll-margin-top: 5rem;
+  margin-bottom: 1.5rem;
+}
+.resume-section .section-heading {
+  font-size: 1.6rem;
+  color: #0085a1;
+  border-bottom: 2px solid #0085a1;
+  padding-bottom: 0.4rem;
+  margin-bottom: 1rem;
+}
+.resume-section .section-heading svg {
+  margin-right: 0.4rem;
+}
+
+.resume-entry {
+  padding: 0.6rem 0;
+  border-bottom: 1px solid #e9ecef;
+}
+.resume-entry:last-child {
+  border-bottom: none;
+}
+.resume-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+}
+.resume-title {
+  display: block;
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: #212529;
+}
+.resume-org {
+  display: block;
+  font-size: 0.95rem;
+  color: #6c757d;
+}
+.resume-date {
+  white-space: nowrap;
+  font-style: italic;
+  color: #6c757d;
+  font-size: 0.95rem;
+}
+.resume-entry p,
+.resume-list li {
+  margin: 0.2rem 0;
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.skill-tags span {
+  background: #e6f3f6;
+  color: #005f73;
+  border-radius: 999px;
+  padding: 0.35rem 0.9rem;
+  font-size: 0.95rem;
+}
+
+.contact-card {
+  border: 1px solid #dee2e6;
+  border-radius: 0.5rem;
+  padding: 1.25rem 1.5rem;
+  margin: 1.5rem 0;
+}
+.contact-card p {
+  margin: 0.5rem 0;
+}
+.contact-card svg {
+  width: 1.25rem;
+  margin-right: 0.6rem;
+  color: #0085a1;
+}
+
+@media (max-width: 576px) {
+  .resume-row {
+    flex-direction: column;
+    gap: 0.1rem;
+  }
+}
+
+/* About page photos */
+.headshot {
+  float: right;
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50%;
+  margin: 0 0 1rem 1.5rem;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+}
+.about-photo {
+  margin: 1.5rem 0 2rem;
+  text-align: center;
+  clear: both;
+}
+.about-photo img {
+  border-radius: 0.5rem;
+}
+.about-photo img {
+  max-height: 340px;
+  width: auto;
+}
+.about-photo .caption {
+  display: block;
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  font-style: italic;
+}
+@media (max-width: 576px) {
+  .headshot {
+    float: none;
+    display: block;
+    margin: 0 auto 1.5rem;
+  }
+}
